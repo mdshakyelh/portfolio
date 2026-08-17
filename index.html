@@ -1,293 +1,802 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>MD Shakyel Hossain | Graphic Designer</title>
+  <title>MD Shakyel Hossain | Graphic Designer</title>
+  <meta name="description" content="MD Shakyel Hossain - Professional Graphic Designer specializing in branding, social media design, flyers and book covers.">
 
-<style>
-*{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
-    scroll-behavior:smooth;
-    font-family:Arial, sans-serif;
-}
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
 
-body{
-    background:#08080c;
-    color:#fff;
-}
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: #08080c;
+      color: #ffffff;
+      line-height: 1.6;
+    }
 
-/* NAVBAR */
-header{
-    position:fixed;
-    top:0;
-    left:0;
-    width:100%;
-    padding:20px 8%;
-    display:flex;
-    justify-content:space-between;
-    align-items:center;
-    background:#08080cf5;
-    backdrop-filter:blur(10px);
-    z-index:1000;
-}
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
 
-.logo{
-    font-size:23px;
-    font-weight:bold;
-}
+    .container {
+      width: 90%;
+      max-width: 1150px;
+      margin: auto;
+    }
 
-.logo span{
-    color:#00e5ff;
-}
+    /* NAVBAR */
+    header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      z-index: 1000;
+      background: rgba(8, 8, 12, 0.92);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid #22222b;
+    }
 
-nav a{
-    color:#fff;
-    text-decoration:none;
-    margin-left:25px;
-    transition:.3s;
-}
+    nav {
+      height: 75px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
 
-nav a:hover{
-    color:#00e5ff;
-}
+    .logo {
+      font-size: 24px;
+      font-weight: 800;
+    }
 
-/* HERO */
-.hero{
-    min-height:100vh;
-    padding:140px 8% 80px;
-    display:flex;
-    justify-content:space-between;
-    align-items:center;
-    gap:50px;
-}
+    .logo span {
+      color: #d4af37;
+    }
 
-.hero-text{
-    max-width:650px;
-}
+    .nav-links {
+      display: flex;
+      gap: 28px;
+      list-style: none;
+    }
 
-.small{
-    color:#00e5ff;
-    font-weight:bold;
-    letter-spacing:2px;
-}
+    .nav-links a {
+      color: #ddd;
+      font-size: 15px;
+      transition: 0.3s;
+    }
 
-.hero h1{
-    font-size:60px;
-    line-height:1.1;
-    margin:15px 0;
-}
+    .nav-links a:hover {
+      color: #d4af37;
+    }
 
-.hero h1 span{
-    color:#00e5ff;
-}
+    .menu-btn {
+      display: none;
+      font-size: 28px;
+      cursor: pointer;
+    }
 
-.hero h2{
-    color:#aaa;
-    margin-bottom:20px;
-}
+    /* HERO */
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      padding-top: 75px;
+    }
 
-.hero p{
-    color:#999;
-    font-size:17px;
-    margin-bottom:30px;
-}
+    .hero-content {
+      max-width: 800px;
+    }
 
-.buttons a{
-    display:inline-block;
-    padding:14px 25px;
-    margin-right:10px;
-    border-radius:8px;
-    text-decoration:none;
-    font-weight:bold;
-}
+    .small-title {
+      color: #d4af37;
+      font-size: 16px;
+      font-weight: bold;
+      letter-spacing: 2px;
+      margin-bottom: 15px;
+      text-transform: uppercase;
+    }
 
-.primary{
-    background:#00e5ff;
-    color:#000;
-}
+    .hero h1 {
+      font-size: clamp(45px, 8vw, 85px);
+      line-height: 1.05;
+      margin-bottom: 20px;
+    }
 
-.secondary{
-    border:1px solid #00e5ff;
-    color:#00e5ff;
-}
+    .hero h1 span {
+      color: #d4af37;
+    }
 
-/* PROFILE */
-.profile{
-    width:320px;
-    height:320px;
-    border-radius:50%;
-    border:5px solid #00e5ff;
-    display:flex;
-    align-items:center;
-    justify-content:center;
-    font-size:80px;
-    font-weight:bold;
-    box-shadow:0 0 50px #00e5ff55;
-}
+    .hero p {
+      max-width: 650px;
+      color: #aaa;
+      font-size: 18px;
+      margin-bottom: 35px;
+    }
 
-/* SECTIONS */
-section{
-    padding:100px 8%;
-}
+    .buttons {
+      display: flex;
+      gap: 15px;
+      flex-wrap: wrap;
+    }
 
-.title{
-    text-align:center;
-    font-size:40px;
-    margin-bottom:50px;
-}
+    .btn {
+      padding: 14px 25px;
+      border-radius: 6px;
+      font-weight: bold;
+      transition: 0.3s;
+      display: inline-block;
+    }
 
-.title span{
-    color:#00e5ff;
-}
+    .btn-primary {
+      background: #d4af37;
+      color: #08080c;
+    }
 
-/* ABOUT */
-.about{
-    max-width:850px;
-    margin:auto;
-    text-align:center;
-    color:#aaa;
-    font-size:17px;
-}
+    .btn-primary:hover {
+      transform: translateY(-3px);
+      background: #f0cc55;
+    }
 
-/* SERVICES */
-.services{
-    display:grid;
-    grid-template-columns:repeat(3,1fr);
-    gap:25px;
-}
+    .btn-outline {
+      border: 1px solid #444;
+      color: #fff;
+    }
 
-.card{
-    background:#111118;
-    padding:35px 25px;
-    border-radius:15px;
-    text-align:center;
-    border:1px solid #22222c;
-    transition:.4s;
-}
+    .btn-outline:hover {
+      border-color: #d4af37;
+      color: #d4af37;
+    }
 
-.card:hover{
-    transform:translateY(-10px);
-    border-color:#00e5ff;
-    box-shadow:0 10px 30px #00e5ff18;
-}
+    /* SECTIONS */
+    section {
+      padding: 100px 0;
+    }
 
-.icon{
-    font-size:40px;
-}
+    .section-title {
+      text-align: center;
+      margin-bottom: 55px;
+    }
 
-.card h3{
-    color:#00e5ff;
-    margin:15px 0;
-}
+    .section-title h2 {
+      font-size: 42px;
+      margin-bottom: 10px;
+    }
 
-.card p{
-    color:#999;
-}
+    .section-title span {
+      color: #d4af37;
+    }
 
-/* SKILLS */
-.skills{
-    max-width:800px;
-    margin:auto;
-}
+    .section-title p {
+      color: #999;
+    }
 
-.skill{
-    margin-bottom:25px;
-}
+    /* ABOUT */
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 50px;
+      align-items: center;
+    }
 
-.skill-name{
-    display:flex;
-    justify-content:space-between;
-    margin-bottom:8px;
-}
+    .about-text h3 {
+      font-size: 30px;
+      margin-bottom: 20px;
+    }
 
-.bar{
-    height:10px;
-    background:#222;
-    border-radius:20px;
-    overflow:hidden;
-}
+    .about-text p {
+      color: #aaa;
+      margin-bottom: 18px;
+    }
 
-.progress{
-    height:100%;
-    background:#00e5ff;
-}
+    .info-box {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 15px;
+    }
 
-.ps{
-    width:95%;
-}
+    .info {
+      background: #111118;
+      padding: 20px;
+      border: 1px solid #22222b;
+      border-radius: 10px;
+    }
 
-.ai{
-    width:90%;
-}
+    .info strong {
+      display: block;
+      color: #d4af37;
+      margin-bottom: 5px;
+    }
 
-.branding{
-    width:88%;
-}
+    .info span {
+      color: #bbb;
+    }
 
-.editing{
-    width:93%;
-}
+    /* SERVICES */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
 
-/* PORTFOLIO */
-.portfolio{
-    display:grid;
-    grid-template-columns:repeat(3,1fr);
-    gap:20px;
-}
+    .service {
+      background: #111118;
+      padding: 35px 25px;
+      border: 1px solid #22222b;
+      border-radius: 12px;
+      transition: 0.3s;
+    }
 
-.project{
-    height:230px;
-    border-radius:15px;
-    background:#15151d;
-    border:1px solid #292933;
-    display:flex;
-    align-items:center;
-    justify-content:center;
-    color:#777;
-    font-size:20px;
-    transition:.4s;
-}
+    .service:hover {
+      transform: translateY(-8px);
+      border-color: #d4af37;
+    }
 
-.project:hover{
-    transform:scale(1.03);
-    border-color:#00e5ff;
-}
+    .service-icon {
+      font-size: 35px;
+      margin-bottom: 18px;
+    }
 
-/* TESTIMONIAL */
-.testimonials{
-    display:grid;
-    grid-template-columns:repeat(3,1fr);
-    gap:25px;
-}
+    .service h3 {
+      margin-bottom: 12px;
+      font-size: 21px;
+    }
 
-.review{
-    background:#111118;
-    padding:30px;
-    border-radius:15px;
-    border:1px solid #22222c;
-}
+    .service p {
+      color: #999;
+    }
 
-.review p{
-    color:#aaa;
-}
+    /* SKILLS */
+    .skills {
+      max-width: 800px;
+      margin: auto;
+    }
 
-.review h4{
-    color:#00e5ff;
-    margin-top:20px;
-}
+    .skill {
+      margin-bottom: 25px;
+    }
 
-/* CONTACT */
-.contact{
-    text-align:center;
-    max-width:700px;
-    margin:auto;
-}
+    .skill-top {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 8px;
+    }
 
-.contact p{
-    color:#aaa;
-    margin:10px;
-}
+    .skill-top span:last-child {
+      color: #d4af37;
+    }
+
+    .bar {
+      height: 9px;
+      background: #22222b;
+      border-radius: 20px;
+      overflow: hidden;
+    }
+
+    .fill {
+      height: 100%;
+      background: #d4af37;
+      border-radius: 20px;
+    }
+
+    /* PORTFOLIO */
+    .portfolio-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+
+    .portfolio-card {
+      min-height: 220px;
+      background: linear-gradient(135deg, #171720, #0d0d12);
+      border: 1px solid #262630;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 30px;
+      transition: 0.3s;
+    }
+
+    .portfolio-card:hover {
+      border-color: #d4af37;
+      transform: translateY(-5px);
+    }
+
+    .portfolio-card h3 {
+      font-size: 23px;
+    }
+
+    .portfolio-card p {
+      color: #999;
+      margin-top: 8px;
+    }
+
+    /* TESTIMONIAL */
+    .review {
+      max-width: 750px;
+      margin: auto;
+      text-align: center;
+      background: #111118;
+      border: 1px solid #22222b;
+      padding: 40px;
+      border-radius: 14px;
+    }
+
+    .stars {
+      color: #d4af37;
+      font-size: 23px;
+      margin-bottom: 18px;
+    }
+
+    .review p {
+      color: #bbb;
+      font-size: 18px;
+      font-style: italic;
+      margin-bottom: 20px;
+    }
+
+    .review h4 {
+      color: #fff;
+    }
+
+    /* CONTACT */
+    .contact-box {
+      max-width: 800px;
+      margin: auto;
+      text-align: center;
+    }
+
+    .contact-box p {
+      color: #999;
+      margin-bottom: 30px;
+    }
+
+    .contact-links {
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+      flex-wrap: wrap;
+    }
+
+    /* FOOTER */
+    footer {
+      border-top: 1px solid #22222b;
+      padding: 30px 0;
+      text-align: center;
+      color: #777;
+    }
+
+    footer span {
+      color: #d4af37;
+    }
+
+    /* MOBILE */
+    @media (max-width: 800px) {
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 75px;
+        left: 0;
+        width: 100%;
+        background: #0b0b10;
+        flex-direction: column;
+        padding: 25px;
+        gap: 20px;
+      }
+
+      .nav-links.active {
+        display: flex;
+      }
+
+      .menu-btn {
+        display: block;
+      }
+
+      .about-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .services-grid,
+      .portfolio-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero h1 {
+        font-size: 48px;
+      }
+
+      .section-title h2 {
+        font-size: 34px;
+      }
+    }
+
+    @media (max-width: 500px) {
+      .info-box {
+        grid-template-columns: 1fr;
+      }
+
+      .hero p {
+        font-size: 16px;
+      }
+
+      section {
+        padding: 75px 0;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <header>
+    <div class="container">
+      <nav>
+        <a href="#home" class="logo">MD <span>SHAKYEL</span></a>
+
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#portfolio">Portfolio</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <div class="menu-btn" onclick="toggleMenu()">☰</div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="container">
+      <div class="hero-content">
+        <div class="small-title">Graphic Designer</div>
+
+        <h1>
+          Creative Design.<br>
+          <span>Powerful Visuals.</span>
+        </h1>
+
+        <p>
+          Hi, I'm MD Shakyel Hossain, a professional graphic designer
+          specializing in modern, clean and impactful visual designs.
+        </p>
+
+        <div class="buttons">
+          <a href="#portfolio" class="btn btn-primary">View My Work</a>
+          <a href="#contact" class="btn btn-outline">Let's Work Together</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="container">
+
+      <div class="section-title">
+        <h2>About <span>Me</span></h2>
+        <p>Professional Graphic Designer</p>
+      </div>
+
+      <div class="about-grid">
+
+        <div class="about-text">
+          <h3>I create designs that communicate.</h3>
+
+          <p>
+            I am MD Shakyel Hossain, a graphic designer with 2 years
+            of experience creating professional and engaging designs.
+          </p>
+
+          <p>
+            My work focuses on clean layouts, strong typography,
+            attractive visuals and professional branding.
+          </p>
+
+          <p>
+            I work with Adobe Photoshop and Adobe Illustrator to
+            create high-quality designs for businesses and brands.
+          </p>
+        </div>
+
+        <div class="info-box">
+
+          <div class="info">
+            <strong>Name</strong>
+            <span>MD Shakyel Hossain</span>
+          </div>
+
+          <div class="info">
+            <strong>Profession</strong>
+            <span>Graphic Designer</span>
+          </div>
+
+          <div class="info">
+            <strong>Experience</strong>
+            <span>2+ Years</span>
+          </div>
+
+          <div class="info">
+            <strong>Location</strong>
+            <span>Dhaka, Bangladesh</span>
+          </div>
+
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services">
+    <div class="container">
+
+      <div class="section-title">
+        <h2>My <span>Services</span></h2>
+        <p>What I can do for your business</p>
+      </div>
+
+      <div class="services-grid">
+
+        <div class="service">
+          <div class="service-icon">🎨</div>
+          <h3>Brand & Logo Design</h3>
+          <p>
+            Professional logo and branding designs that build a strong
+            visual identity for your business.
+          </p>
+        </div>
+
+        <div class="service">
+          <div class="service-icon">📱</div>
+          <h3>Social Media Design</h3>
+          <p>
+            Attractive social media posts, advertisements and promotional
+            graphics designed to get attention.
+          </p>
+        </div>
+
+        <div class="service">
+          <div class="service-icon">📄</div>
+          <h3>Flyer & Brochure</h3>
+          <p>
+            Professional flyers, brochures and marketing materials
+            designed for businesses and brands.
+          </p>
+        </div>
+
+        <div class="service">
+          <div class="service-icon">📕</div>
+          <h3>Book Cover Design</h3>
+          <p>
+            Creative and professional book cover designs that make
+            your book stand out.
+          </p>
+        </div>
+
+        <div class="service">
+          <div class="service-icon">🖼️</div>
+          <h3>Photo Editing</h3>
+          <p>
+            Background removal, photo retouching, manipulation and
+            professional Photoshop editing.
+          </p>
+        </div>
+
+        <div class="service">
+          <div class="service-icon">💻</div>
+          <h3>Digital Graphics</h3>
+          <p>
+            Modern digital graphics and promotional designs for
+            websites, advertisements and online businesses.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section>
+    <div class="container">
+
+      <div class="section-title">
+        <h2>My <span>Skills</span></h2>
+        <p>Tools and expertise</p>
+      </div>
+
+      <div class="skills">
+
+        <div class="skill">
+          <div class="skill-top">
+            <span>Adobe Photoshop</span>
+            <span>95%</span>
+          </div>
+          <div class="bar">
+            <div class="fill" style="width:95%"></div>
+          </div>
+        </div>
+
+        <div class="skill">
+          <div class="skill-top">
+            <span>Adobe Illustrator</span>
+            <span>90%</span>
+          </div>
+          <div class="bar">
+            <div class="fill" style="width:90%"></div>
+          </div>
+        </div>
+
+        <div class="skill">
+          <div class="skill-top">
+            <span>Branding</span>
+            <span>88%</span>
+          </div>
+          <div class="bar">
+            <div class="fill" style="width:88%"></div>
+          </div>
+        </div>
+
+        <div class="skill">
+          <div class="skill-top">
+            <span>Social Media Design</span>
+            <span>92%</span>
+          </div>
+          <div class="bar">
+            <div class="fill" style="width:92%"></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PORTFOLIO -->
+  <section id="portfolio">
+    <div class="container">
+
+      <div class="section-title">
+        <h2>My <span>Portfolio</span></h2>
+        <p>Selected design categories</p>
+      </div>
+
+      <div class="portfolio-grid">
+
+        <div class="portfolio-card">
+          <div>
+            <h3>Brand Identity</h3>
+            <p>Logo & Branding</p>
+          </div>
+        </div>
+
+        <div class="portfolio-card">
+          <div>
+            <h3>Social Media</h3>
+            <p>Posts & Advertisements</p>
+          </div>
+        </div>
+
+        <div class="portfolio-card">
+          <div>
+            <h3>Flyer Design</h3>
+            <p>Marketing Materials</p>
+          </div>
+        </div>
+
+        <div class="portfolio-card">
+          <div>
+            <h3>Brochure Design</h3>
+            <p>Business Brochures</p>
+          </div>
+        </div>
+
+        <div class="portfolio-card">
+          <div>
+            <h3>Book Cover</h3>
+            <p>Creative Cover Design</p>
+          </div>
+        </div>
+
+        <div class="portfolio-card">
+          <div>
+            <h3>Photo Editing</h3>
+            <p>Photoshop Editing</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- REVIEW -->
+  <section>
+    <div class="container">
+
+      <div class="section-title">
+        <h2>Client <span>Review</span></h2>
+      </div>
+
+      <div class="review">
+        <div class="stars">★★★★★</div>
+
+        <p>
+          "Professional, creative and easy to work with.
+          The final design was exactly what I needed."
+        </p>
+
+        <h4>Happy Client</h4>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="container">
+
+      <div class="section-title">
+        <h2>Let's <span>Work Together</span></h2>
+        <p>Have a project in mind? Let's create something amazing.</p>
+      </div>
+
+      <div class="contact-box">
+
+        <p>
+          I'm available for freelance graphic design projects,
+          branding, social media design, flyers, brochures and more.
+        </p>
+
+        <div class="contact-links">
+
+          <a href="mailto:your-email@example.com"
+             class="btn btn-primary">
+            Email Me
+          </a>
+
+          <a href="https://www.behance.net/"
+             target="_blank"
+             class="btn btn-outline">
+            Behance
+          </a>
+
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <p>
+        © 2026 <span>MD Shakyel Hossain</span>.
+        All Rights Reserved.
+      </p>
+    </div>
+  </footer>
+
+  <script>
+    function toggleMenu() {
+      document.getElementById("navLinks").classList.toggle("active");
+    }
+
+    document.querySelectorAll(".nav-links a").forEach(function(link) {
+      link.addEventListener("click", function() {
+        document.getElementById("navLinks").classList.remove("active");
+      });
+    });
+  </script>
+
+</body>
+</html>
